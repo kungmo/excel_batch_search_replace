@@ -5,7 +5,7 @@
 
 [![Download Latest Release](https://img.shields.io/github/v/release/kungmo/excel_batch_search_replace?label=Download&style=for-the-badge&color=blue)](https://github.com/kungmo/excel_batch_search_replace/releases/latest)
 
-👆 **위 버튼을 클릭하여 `excel_batch_search_replace.exe`를 다운로드하세요.**
+👆 **위 버튼을 클릭하여 `excel_batch_search_replace_1.0.exe `를 다운로드하세요.**
 
 
 ## 🛠 개발자용 설치 (소스 코드 실행)
@@ -82,5 +82,6 @@ python excel_batch_search_replace.py
     '추가 정보' 클릭
 
     '실행' 버튼 클릭
+
 
 이 프로그램은 개인 개발자가 만든 것으로 디지털 서명이 없어 윈도우 보안 경고가 뜰 수 있으나, 악성 코드가 포함되어 있지 않습니다.
